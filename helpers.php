@@ -8,7 +8,7 @@ function e(?string $text): string
 
 function alert(string $message, string $type = 'danger'): string
 {
-    return '<div class="alert alert-' . e($type) . '">' . e($message) . '<?div>';
+    return '<div class="alert alert-' . e($type) . '">' . e($message) . '</div>';
 }
 
 function load_users(string $file): array
